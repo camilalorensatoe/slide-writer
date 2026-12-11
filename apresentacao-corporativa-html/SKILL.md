@@ -1,5 +1,5 @@
 ---
-name: slide-writer
+name: apresentacao-corporativa-html
 display_name: Slide-Writer
 description: 把想法、大纲、文档或草稿变成结构清晰、设计精良的企业级 HTML 演示文稿。
 version: 1.0.0
